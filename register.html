@@ -11,4 +11,44 @@
     <p><label for="phone">Mobile number (10 digits, e.g. 0241234567)</label><br>
        <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="0[25][0-9]{8}"></p>
   </fieldset>
+  <fieldset>
+  <legend>Club preferences</legend>
+
+  <p><label for="level">Level of study</label><br>
+     <select id="level" name="level" required>
+       <option value="">-- Choose your level --</option>
+       <option value="100">Level 100</option>
+       <option value="200">Level 200</option>
+       <option value="300">Level 300</option>
+       <option value="400">Level 400</option>
+     </select></p>
+
+  <fieldset>
+    <legend>Preferred meeting time</legend>
+    <input type="radio" id="t-morning" name="time" value="morning" checked>
+    <label for="t-morning">Morning</label>
+    <input type="radio" id="t-afternoon" name="time" value="afternoon">
+    <label for="t-afternoon">Afternoon</label>
+    <input type="radio" id="t-evening" name="time" value="evening">
+    <label for="t-evening">Evening</label>
+  </fieldset>
+
+  <fieldset>
+    <legend>Areas of interest</legend>
+    <input type="checkbox" id="i-web" name="interest" value="web-security">
+    <label for="i-web">Web security</label>
+    <input type="checkbox" id="i-net" name="interest" value="networking">
+    <label for="i-net">Networking</label>
+    <input type="checkbox" id="i-ctf" name="interest" value="ctf">
+    <label for="i-ctf">Capture the flag games</label>
+  </fieldset>
+
+  <p><label for="notes">Anything we should know?</label><br>
+     <textarea id="notes" name="notes" rows="3" cols="40"></textarea></p>
+</fieldset>
+
+<p><input type="checkbox" id="agree" name="agree" required>
+   <label for="agree">I agree that the club may contact me about meetings.</label></p>
+
+<button type="submit">Register for the club</button>
 </form>
