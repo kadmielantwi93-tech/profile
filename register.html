@@ -1,0 +1,14 @@
+<form method="get">
+  <fieldset>
+    <legend>Your details</legend>
+
+    <p><label for="fullname">Full name</label><br>
+       <input type="text" id="fullname" name="fullname" autocomplete="name" required minlength="3"></p>
+
+    <p><label for="email">Email address</label><br>
+       <input type="email" id="email" name="email" autocomplete="email" required></p>
+
+    <p><label for="phone">Mobile number (10 digits, e.g. 0241234567)</label><br>
+       <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="0[25][0-9]{8}"></p>
+  </fieldset>
+</form>
